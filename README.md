@@ -38,6 +38,10 @@ world/
     Object.lua
 ```
 
-Currently supports meshes and lights. Other object types might follow as Orka gains support for them.
+## Planned and unavailable features
+
+- Export is limited to meshes and point or spot lights. Blender animation, armatures, cameras, and 3D audio are unavailable.
+- Chunked scenes and custom per-model LOD meshes are unavailable in the add-on.
+- Particle emitters, billboards, and dedicated trigger areas are planned in Orka.
 
 Yep, I made this addon with the help of AI.
